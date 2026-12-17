@@ -1,0 +1,136 @@
+{
+  "schema": "v5.2-data-manifest-v1",
+  "generated_at": "2026-12-17",
+  "note": "v5.2 阶段为计划中的 GPU 全量训练与本地优化，尚未执行；此清单记录 v5.2 输入数据。",
+  "kept": [
+    {
+      "name": "full_a_share_v3_base",
+      "role": "基础行情与特征缓存（v5.1代码路径依赖）",
+      "path": "data/processed/full_a_share_v3_base",
+      "rows": 10517986,
+      "symbols": 5475,
+      "n_dates": 2428,
+      "source_start": "2016-12-16",
+      "source_end": "2026-12-16",
+      "schema_version": null,
+      "features_count": 41,
+      "annotation_columns_count": 0,
+      "label_columns_count": 0,
+      "aux_columns_count": 0,
+      "size_bytes": 3379752909,
+      "manifest_sha256": "2aa8ffcb6e3a78df8273bd8105a5e6839b9cdd71d87cdaeeabfa60930e08b9eb"
+    },
+    {
+      "name": "full_a_share_v3_annotated",
+      "role": "v5.1依赖的标注缓存；完整保留",
+      "path": "data/processed/full_a_share_v3_annotated",
+      "rows": 10517986,
+      "symbols": 5475,
+      "n_dates": 2428,
+      "source_start": "2016-12-16",
+      "source_end": "2026-12-16",
+      "schema_version": "full-annotated-v3",
+      "features_count": 41,
+      "annotation_columns_count": 57,
+      "label_columns_count": 0,
+      "aux_columns_count": 0,
+      "size_bytes": 5635470830,
+      "manifest_sha256": "618045acb934404d3810f286ed5783622f75ce61f004987704c570b7a8098f10"
+    },
+    {
+      "name": "full_a_share_v4_annotated",
+      "role": "全量标注数据（最新 v4）",
+      "path": "data/processed/full_a_share_v4_annotated",
+      "rows": 10517986,
+      "symbols": 5475,
+      "n_dates": 2428,
+      "source_start": "2016-12-16",
+      "source_end": "2026-12-16",
+      "schema_version": "full-annotated-v4",
+      "features_count": 113,
+      "annotation_columns_count": 57,
+      "label_columns_count": 55,
+      "aux_columns_count": 4,
+      "size_bytes": 5962934108,
+      "manifest_sha256": "3e6bd792ce7ce39eb25b9354008652e87007e3d1a087420c78182a6ce0a17d84"
+    },
+    {
+      "name": "full_a_share_v4_timeframes",
+      "role": "周/月多周期数据",
+      "path": "data/processed/full_a_share_v4_timeframes",
+      "size_bytes": 458405937,
+      "weekly_rows": 2226095,
+      "weekly_periods": 513,
+      "weekly_range": [
+        "2016-12-16",
+        "2026-12-16"
+      ],
+      "monthly_rows": 527516,
+      "monthly_periods": 121,
+      "monthly_range": [
+        "2016-12-30",
+        "2026-12-16"
+      ],
+      "columns_count": 63,
+      "weekly_meta_sha256": "e29b7ab232d4ab67a0ca42c58ea3a0a76fbd14550acd309923e0be647b7d8988",
+      "monthly_meta_sha256": "be59db01b0957c80e169f3e2322aa14983e03ff4b29459a576ccde67868d911b"
+    }
+  ],
+  "notes": [
+    "v4_annotated 为最新全量标注：113 features + 57 annotation + 55 label + 4 aux columns",
+    "时间区间 2016-12-16 至 2026-12-16；未含北交所；无历史逐日ST名单；涨跌停为价格匹配代理",
+    "v3_base/v3_annotated 被 experiments/data_v5/v5_core.py 引用，保留"
+  ],
+  "removed": [
+    {
+      "path": "data/processed/full_a_share_labeled",
+      "rows": 9404463,
+      "symbols": 4612,
+      "n_dates": 2425,
+      "size_kib": 2584424,
+      "reason": "旧版标注数据，已被 v3/v4 全量版取代"
+    },
+    {
+      "path": "data/processed/full_a_share_training_bundle.tar",
+      "size_kib": 2161576,
+      "reason": "旧版训练上传包，与旧 9,404,463 行数据绑定"
+    }
+  ],
+  "retained_due_to_chat_reference": [
+    {
+      "path": "data/processed/full_a_share_annotated",
+      "rows": 9404463,
+      "symbols": 4612,
+      "n_dates": 2425,
+      "schema_version": "full-annotated-v2",
+      "size_kib": 4668452,
+      "note": "会话引用保护，未删除、未改动"
+    }
+  ],
+  "freed_kib": 4746000,
+  "complete_dataset": {
+    "name": "full_a_share_complete_v1",
+    "path": "data/processed/full_a_share_complete_v1",
+    "rows": 10517986,
+    "n_dates": 2428,
+    "active_sids": 5474,
+    "columns": 201,
+    "derived_columns": [
+      "amplitude",
+      "total_mcap_yuan",
+      "float_mcap_eq_yuan",
+      "float_mcap_turnover_yuan"
+    ],
+    "built_from": "full_a_share_v4_annotated",
+    "validation_receipt": "data/processed/full_a_share_complete_v1/validation_receipt.json"
+  },
+  "migration": {
+    "date": "2026-12-17",
+    "v5_core_paths_switched_to": "data/processed/full_a_share_complete_v1",
+    "caches_copied": true,
+    "timeframes_copied": true,
+    "old_dirs_deleted": false,
+    "blocked_by": "CHAT_REFERENCE_PROTECTED",
+    "note": "旧 v3_base/v3_annotated/v4_annotated/v4_timeframes 仍在；删除被会话引用保护拦截"
+  }
+}

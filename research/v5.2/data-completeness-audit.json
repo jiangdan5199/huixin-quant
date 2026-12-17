@@ -1,0 +1,220 @@
+{
+  "schema": "v5.2-data-completeness-audit-v1",
+  "audit_date": "2026-12-17",
+  "scope": [
+    "full_a_share_v3_base",
+    "full_a_share_v3_annotated",
+    "full_a_share_v4_annotated",
+    "full_a_share_v4_timeframes",
+    "v5.1 required _cache arrays"
+  ],
+  "verdict": "结构完整、主键唯一、跨版本一致；存在已知字段缺失、预热期缺失与标签右删失缺口",
+  "structure": {
+    "year_partitions": 11,
+    "rows": 10517986,
+    "manifest_rows": 10517986,
+    "year_rows_match_manifest": true,
+    "parquet_columns": 197,
+    "manifest_columns_present": true,
+    "features": 113,
+    "annotation": 57,
+    "label": 55,
+    "aux": 4,
+    "features_include_annotation": 57
+  },
+  "keys": {
+    "duplicates": 0,
+    "unique_sid": 5474,
+    "declared_symbols": 5475,
+    "zero_bar_symbols": [
+      {
+        "sid": 3025,
+        "symbol": "301639.SZ",
+        "has_bars": false
+      }
+    ],
+    "unique_dates": 2428,
+    "date_min": "2016-12-16",
+    "date_max": "2026-12-16",
+    "max_gap_days": 11
+  },
+  "coverage": {
+    "grid_cells": 13293300,
+    "actual_rows": 10517986,
+    "grid_coverage_pct": 79.12,
+    "internal_span_rows": 10628088,
+    "internal_missing": 110102,
+    "internal_coverage_pct": 98.96,
+    "pre_or_post_missing": 2665212,
+    "stocks_last_before_end": 257,
+    "stocks_last_at_end": 5217,
+    "list_date_nan_active": 196,
+    "first_date_mismatch_vs_list_date": 187
+  },
+  "values": {
+    "ohlc_invalid_all_zero": true,
+    "inf_cells": 0,
+    "nan_cells": 12917266,
+    "float_columns_with_nan": 93,
+    "int_columns_with_neg1": 42,
+    "neg1_cells": 4068024,
+    "top_missing_features": [
+      {
+        "column": "is_st",
+        "nan": 923348,
+        "pct": 8.78
+      },
+      {
+        "column": "vol_pct250_ex",
+        "nan": 654765,
+        "pct": 6.23
+      },
+      {
+        "column": "price_pos250",
+        "nan": 649333,
+        "pct": 6.17
+      },
+      {
+        "column": "pos250_state",
+        "nan": 649333,
+        "pct": 6.17
+      },
+      {
+        "column": "atr_pct60",
+        "nan": 393572,
+        "pct": 3.74
+      },
+      {
+        "column": "atr_regime_state",
+        "nan": 393572,
+        "pct": 3.74
+      },
+      {
+        "column": "ma60_dev",
+        "nan": 322650,
+        "pct": 3.07
+      },
+      {
+        "column": "ma_stack_state",
+        "nan": 322650,
+        "pct": 3.07
+      },
+      {
+        "column": "ma_align",
+        "nan": 322650,
+        "pct": 3.07
+      },
+      {
+        "column": "pos60",
+        "nan": 322650,
+        "pct": 3.07
+      },
+      {
+        "column": "dd60",
+        "nan": 322650,
+        "pct": 3.07
+      },
+      {
+        "column": "rally_from_low60",
+        "nan": 322650,
+        "pct": 3.07
+      }
+    ],
+    "is_st_nan_pct": 8.78,
+    "is_st_nan_by_board": {
+      "sse_main": 23.66,
+      "szse_main": 0.0,
+      "chinext": 0.0,
+      "star": 3.8
+    }
+  },
+  "labels": {
+    "missing_explained_by": {
+      "calendar_end_plus_target_absent": {
+        "1": [
+          5217,
+          6800,
+          12017
+        ],
+        "2": [
+          10436,
+          11243,
+          21679
+        ],
+        "5": [
+          26097,
+          22708,
+          48805
+        ],
+        "20": [
+          104375,
+          47631,
+          152006
+        ]
+      }
+    },
+    "mfe_mae_touch_missing_equals_incomplete_window": {
+      "1": 12017,
+      "5": 59753,
+      "20": 234197
+    }
+  },
+  "timeframes": {
+    "weekly": {
+      "rows": 2226095,
+      "periods": 513,
+      "columns": 63,
+      "duplicates": 0,
+      "n_days_sum": 10517986,
+      "null_cells": 8113086,
+      "context_null_pct": {
+        "ret_1": 0.25,
+        "ret_4": 0.98,
+        "ma20_ratio": 4.66,
+        "boll_pctb": 4.66,
+        "boll_width": 4.66,
+        "atr_pct": 3.19,
+        "volatility20": 4.91,
+        "pos60": 14.39,
+        "vol_ratio20": 2.21,
+        "turnover_ratio20": 2.21,
+        "n_days": 0.0
+      },
+      "all_null_columns": [
+        "log_total_mcap",
+        "log_float_mcap_eq"
+      ]
+    },
+    "monthly": {
+      "rows": 527516,
+      "periods": 121,
+      "columns": 63,
+      "duplicates": 0,
+      "n_days_sum": 10517986,
+      "null_cells": 4532827,
+      "context_null_pct": {
+        "ret_1": 1.04,
+        "ret_4": 4.15,
+        "ma20_ratio": 19.5,
+        "boll_pctb": 19.5,
+        "boll_width": 19.5,
+        "atr_pct": 13.4,
+        "volatility20": 20.51,
+        "pos60": 58.09,
+        "vol_ratio20": 9.3,
+        "turnover_ratio20": 9.3,
+        "n_days": 0.0
+      },
+      "all_null_columns": [
+        "log_total_mcap",
+        "log_float_mcap_eq"
+      ]
+    }
+  },
+  "consistency": {
+    "v3_base_vs_v4_core_cols_mismatch": 0,
+    "cache_close_equals_v4_close": true,
+    "same_key_order": true,
+    "cache_finite_close": 10517986
+  }
+}

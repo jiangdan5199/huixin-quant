@@ -1,0 +1,175 @@
+{
+  "schema": "v5.2-annotation-catalog-v1",
+  "dataset": "full_a_share_v4_annotated",
+  "annotation_count": 57,
+  "label_count": 55,
+  "aux_columns": [
+    "total_shares",
+    "float_shares_eq",
+    "industry1_code",
+    "industry2_code"
+  ],
+  "annotation_groups": {
+    "趋势与动量": [
+      "rsi14",
+      "rsi14_state",
+      "macd_dif_norm",
+      "macd_dea_norm",
+      "macd_hist_x2_norm",
+      "macd_state",
+      "macd_cross_event",
+      "kdj_k",
+      "kdj_d",
+      "kdj_j",
+      "kdj_reversal_event",
+      "ma5_ratio_v",
+      "ma20_dev_v",
+      "ma60_dev",
+      "ma_stack_state",
+      "ma_align"
+    ],
+    "波动与通道": [
+      "boll_pctb",
+      "boll_width",
+      "boll_state",
+      "boll_breakout_event",
+      "atr14_norm",
+      "atr_pct60",
+      "atr_regime_state"
+    ],
+    "位置、回撤与速度": [
+      "pos20",
+      "pos60",
+      "dd60",
+      "price_pos250",
+      "pos250_state",
+      "hist_days",
+      "hist_tier",
+      "speed5_z",
+      "accel5_z",
+      "trend_speed_state",
+      "acceleration_state",
+      "ev_turn5",
+      "ev_ma20_cross",
+      "ev_breakout20"
+    ],
+    "有效性": [
+      "ret1_valid",
+      "ret5_valid",
+      "ret20_valid",
+      "vol20_valid"
+    ],
+    "量能与量价": [
+      "vol_ratio20_ex",
+      "amt_ratio20_ex",
+      "vol_z60_ex",
+      "vol_pct250_ex",
+      "vol_chg_1",
+      "vol_state",
+      "pv_state",
+      "pv_lim_state",
+      "vol_breakout",
+      "vol_breakdown",
+      "vol_shrink_stabilize",
+      "pv_top_diverge",
+      "pv_bottom_diverge",
+      "vol_extreme_high",
+      "vol_extreme_low"
+    ],
+    "生命周期": [
+      "resumption_day"
+    ]
+  },
+  "label_groups": {
+    "收益与方向": [
+      "fwd_ret_1",
+      "y_up_1",
+      "fwd_ret_5",
+      "y_up_5",
+      "fwd_ret_20",
+      "y_up_20"
+    ],
+    "涨跌分类": [
+      "y_class_1",
+      "y_class_2",
+      "y_class_5",
+      "y_class_20"
+    ],
+    "涨跌停/一字板连续天数": [
+      "k_limup_after",
+      "k_onedn_after",
+      "k_oneup_after",
+      "k_limdn_after"
+    ],
+    "未来窗口涨跌停计数与首次": [
+      "limit_up_count_next5",
+      "limit_up_count_next20",
+      "limit_dn_count_next5",
+      "limit_dn_count_next20",
+      "first_limup_day_next20",
+      "first_limdn_day_next20"
+    ],
+    "次日涨跌停/一字": [
+      "next_lim_up",
+      "next_lim_dn",
+      "next_one_up",
+      "next_one_dn"
+    ],
+    "路径极值 MFE/MAE": [
+      "fwd_mfe_1",
+      "fwd_mfe_5",
+      "fwd_mfe_20",
+      "fwd_mae_1",
+      "fwd_mae_5",
+      "fwd_mae_20"
+    ],
+    "截面排名": [
+      "fwd_rank_1",
+      "fwd_rank_5",
+      "fwd_rank_20"
+    ],
+    "触阈事件": [
+      "fwd_touch_up5_1",
+      "fwd_touch_dn5_1",
+      "fwd_touch_up10_1",
+      "fwd_touch_dn10_1",
+      "fwd_touch_up20_1",
+      "fwd_touch_dn20_1",
+      "fwd_touch_up5_5",
+      "fwd_touch_dn5_5",
+      "fwd_touch_up10_5",
+      "fwd_touch_dn10_5",
+      "fwd_touch_up20_5",
+      "fwd_touch_dn20_5",
+      "fwd_touch_up5_20",
+      "fwd_touch_dn5_20",
+      "fwd_touch_up10_20",
+      "fwd_touch_dn10_20",
+      "fwd_touch_up20_20",
+      "fwd_touch_dn20_20"
+    ],
+    "最大连涨/连跌": [
+      "fwd_maxrunup_5",
+      "fwd_maxrundn_5",
+      "fwd_maxrunup_20",
+      "fwd_maxrundn_20"
+    ]
+  },
+  "enumerations": {
+    "rsi14_state": "-1<30; 0 [30,70]; 1>70",
+    "macd_state": "0<0&<DEA;1<0&>=DEA;2>=0&<DEA;3>=0&>=DEA",
+    "macd_cross_event": "+1金叉; -1死叉; 0无",
+    "kdj_reversal_event": "+1低位金叉K<=30; -1高位死叉K>=70; 0其余",
+    "ma_stack_state": "2强多;1弱多;0交织;-1弱空;-2强空",
+    "ma_align": "+1;0;-1",
+    "boll_state": "0 C<L;1 L<=C<MID;2 MID<=C<=U;3 C>U",
+    "boll_breakout_event": "+1上破;-1下破;0无",
+    "atr_regime_state": "0低波动p<=.2;1中性;2高波动p>=.8",
+    "trend_speed_state": "0快速下跌;1下跌;2横盘;3上涨;4快速上涨",
+    "acceleration_state": "0加速下跌;1跌势放缓;2平稳;3涨势放缓;4加速上涨",
+    "ev_breakout20": "+2放量突破;+1突破;-1跌破;-2放量跌破;0其余",
+    "vol_state": "0极度缩量;1缩量;2常态;3温和放量;4显著放量;5极端放量",
+    "pv_state": "1涨增;2涨平;3涨缩;4平增;5平平;6平缩;7跌增;8跌平;9跌缩",
+    "pv_lim_state": "0非涨跌停;1一字涨停;2非一字涨停放量;3非一字涨停缩/平量;4一字跌停;5非一字跌停放量;6非一字跌停缩/平量"
+  }
+}

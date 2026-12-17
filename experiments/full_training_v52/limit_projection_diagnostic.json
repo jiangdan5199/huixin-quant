@@ -1,0 +1,133 @@
+{
+  "model": "Hybrid_v52_Final",
+  "evaluated_rows": 100000,
+  "support": "next-grid-day conditional returns only; observed returns never clipped",
+  "observed_outside_default_proxy": 637,
+  "examples": [
+    {
+      "status": "proxy_truncated_renormalized",
+      "interior_pmf": [
+        0.0,
+        0.0,
+        0.0008280176145026869,
+        0.008322361085502598,
+        0.03677222261751747,
+        0.2207532548628131,
+        0.1854364787499425,
+        0.11791117836711545,
+        0.17185850255300186,
+        0.19394738372723297,
+        0.04349191943150631,
+        0.016078420200574498,
+        0.0030053552309870953,
+        0.0015949055593034028,
+        0.0,
+        0.0
+      ],
+      "mass_outside_proxy_interval": 0.005174011865165085,
+      "pmf_sum": 1.0,
+      "boundary_atoms": null,
+      "note": "Coarse bins cannot identify tick-level limit atoms; bounded PMF diagnostic only."
+    },
+    {
+      "status": "proxy_truncated_renormalized",
+      "interior_pmf": [
+        0.0,
+        0.0,
+        0.001612700902978804,
+        0.014824441349666775,
+        0.052262665202592824,
+        0.21986970619262555,
+        0.16204636718359716,
+        0.11329018543744576,
+        0.16378668503651161,
+        0.20072769260199655,
+        0.04868817553919443,
+        0.01805825406534672,
+        0.0032999907082031116,
+        0.001533135779840676,
+        0.0,
+        0.0
+      ],
+      "mass_outside_proxy_interval": 0.005109621910378337,
+      "pmf_sum": 1.0,
+      "boundary_atoms": null,
+      "note": "Coarse bins cannot identify tick-level limit atoms; bounded PMF diagnostic only."
+    },
+    {
+      "status": "proxy_truncated_renormalized",
+      "interior_pmf": [
+        0.0,
+        0.0,
+        0.0012096073573646296,
+        0.011272834558148228,
+        0.044869805580095456,
+        0.21525934194535382,
+        0.17374482293671842,
+        0.11977433993774399,
+        0.17009574681836542,
+        0.1983115680413361,
+        0.04616679081587295,
+        0.015317667950292987,
+        0.002610156066439352,
+        0.001367317992268668,
+        0.0,
+        0.0
+      ],
+      "mass_outside_proxy_interval": 0.004913929267786443,
+      "pmf_sum": 1.0,
+      "boundary_atoms": null,
+      "note": "Coarse bins cannot identify tick-level limit atoms; bounded PMF diagnostic only."
+    },
+    {
+      "status": "proxy_truncated_renormalized",
+      "interior_pmf": [
+        0.0,
+        0.0,
+        0.003046241779027344,
+        0.02481461972208278,
+        0.05733746938964475,
+        0.19434571751996316,
+        0.14964667488705521,
+        0.11463037926961045,
+        0.16009737720214315,
+        0.20840458720163252,
+        0.060964614974814285,
+        0.02212615105258656,
+        0.0032096687592822835,
+        0.0013764982421574762,
+        0.0,
+        0.0
+      ],
+      "mass_outside_proxy_interval": 0.004794810083694756,
+      "pmf_sum": 1.0,
+      "boundary_atoms": null,
+      "note": "Coarse bins cannot identify tick-level limit atoms; bounded PMF diagnostic only."
+    },
+    {
+      "status": "proxy_truncated_renormalized",
+      "interior_pmf": [
+        0.0,
+        0.0,
+        0.0027114370228638585,
+        0.02092497006256367,
+        0.04937961743062205,
+        0.17549697130064573,
+        0.14643062480081895,
+        0.12264286054283062,
+        0.17166969234982463,
+        0.22109198811941927,
+        0.06347638668209452,
+        0.021794155345805567,
+        0.0030361440401713985,
+        0.001345152302339767,
+        0.0,
+        0.0
+      ],
+      "mass_outside_proxy_interval": 0.005619529983960092,
+      "pmf_sum": 1.0,
+      "boundary_atoms": null,
+      "note": "Coarse bins cannot identify tick-level limit atoms; bounded PMF diagnostic only."
+    }
+  ]
+}

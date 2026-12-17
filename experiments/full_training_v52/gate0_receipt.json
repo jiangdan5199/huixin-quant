@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "n_tested_origins": 18,
+  "max_origin_di": 1954,
+  "v51_bitwise_equal": true,
+  "v52_bitwise_equal": true,
+  "rolling_prior_bitwise_equal": true,
+  "label_purge": {
+    "status": "passed",
+    "purge_days": 20,
+    "checks": {
+      "train_h1": {
+        "max_label_grid": 1692,
+        "next_start": 1712
+      },
+      "es_h1": {
+        "max_label_grid": 1779,
+        "next_start": 1799
+      },
+      "cal_h1": {
+        "max_label_grid": 1866,
+        "next_start": 1886
+      },
+      "gate_h1": {
+        "max_label_grid": 1934,
+        "next_start": 1954
+      },
+      "train_h2": {
+        "max_label_grid": 1693,
+        "next_start": 1712
+      },
+      "es_h2": {
+        "max_label_grid": 1780,
+        "next_start": 1799
+      },
+      "cal_h2": {
+        "max_label_grid": 1867,
+        "next_start": 1886
+      },
+      "gate_h2": {
+        "max_label_grid": 1935,
+        "next_start": 1954
+      },
+      "train_h5": {
+        "max_label_grid": 1696,
+        "next_start": 1712
+      },
+      "es_h5": {
+        "max_label_grid": 1783,
+        "next_start": 1799
+      },
+      "cal_h5": {
+        "max_label_grid": 1870,
+        "next_start": 1886
+      },
+      "gate_h5": {
+        "max_label_grid": 1938,
+        "next_start": 1954
+      },
+      "train_h20": {
+        "max_label_grid": 1711,
+        "next_start": 1712
+      },
+      "es_h20": {
+        "max_label_grid": 1798,
+        "next_start": 1799
+      },
+      "cal_h20": {
+        "max_label_grid": 1885,
+        "next_start": 1886
+      },
+      "gate_h20": {
+        "max_label_grid": 1953,
+        "next_start": 1954
+      }
+    }
+  }
+}

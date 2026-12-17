@@ -1,0 +1,22 @@
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Datasets & raw caches (local 6.0GB full_a_share_complete_v1)
+data/
+*.parquet
+*.npy
+*.npz
+
+# Model binary weights (generated locally via --mode train / --mode assemble)
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.onnx
+
+# Local prediction exports & OS metadata
+*.csv
+.DS_Store
